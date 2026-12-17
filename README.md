@@ -10,7 +10,15 @@ The website for ALBAN TV, a channel founded by Alban Byamugisha in Kampala, Ugan
 - A founder section
 - A contact form that opens the visitor's email app with a pre-filled message, plus the email address and social links
 
-## Built with
+## Tech stack
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/icons/react.svg" width="36" height="36" alt=""><br>React</td>
+    <td align="center"><img src="docs/icons/javascript.svg" width="36" height="36" alt=""><br>JavaScript</td>
+    <td align="center"><img src="docs/icons/css.svg" width="36" height="36" alt=""><br>CSS</td>
+  </tr>
+</table>
 
 - React 19 and Vite 8
 - Plain CSS in `src/index.css`
