@@ -1,6 +1,6 @@
 # ALBAN TV: Just Level
 
-The website for ALBAN TV, a channel founded by Alban Byamugisha in Kampala, Uganda. It is a one-page React site built with Anthony Byamugisha.
+A one-page React website for ALBAN TV, built by Alban Byamugisha with Anthony Byamugisha. It is a project, not a live TV channel site.
 
 ## What it does
 
